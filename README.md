@@ -1,108 +1,53 @@
-<!-- ====================================================== README DE PROFIL GITHUB - VERSION DESIGN 1) Remplacez YOUR_GITHUB_USERNAME par votre vrai nom d'utilisateur GitHub (partout) 2) Remplacez les liens "#" des projets par les liens de vos dépôts ====================================================== -->
+<!-- ====================================================== README DE PROFIL GITHUB - PALETTE NEUTRE (beige, taupe, marron) 1) Remplacez YOUR_GITHUB_USERNAME par votre nom d'utilisateur GitHub 2) Remplacez les liens "#" par les liens de vos dépôts ====================================================== -->
+Hi there 👋 Afficher l’image
+🎓 Final-year Computer Engineering student at ESPRIT, majoring in Cloud Computing & Infrastructure
+☁️ I build infrastructure: OpenStack, Kubernetes, Ansible, Prometheus/Grafana
+🤖 I like applying AI to real applications: embeddings, LLMs, computer vision, load forecasting
+🔄 I automate delivery with Docker, GitLab CI/CD and SonarQube
+📫 Reach me: salimagoubi9@gmail.com
+💡 About me
 
-Afficher l’image
+I'm a final-year engineering student who enjoys the layer under the application: the cloud, the cluster and the pipeline that make a product run. In my GRINTA project, I designed a private OpenStack cloud with a PaaS layer, automated the Kubernetes cluster with Ansible roles, monitored it with Prometheus and Grafana, and hosted an AI-powered sport and wellness application on top of it. During my internship at ESPRITTECH, I containerized an academic project platform, deployed it on Kubernetes and built its GitLab CI/CD pipeline.
 
-Typing SVG
+🌐 Socials
 
+LinkedIn Gmail
 
+💻 Tech Stack
 
+Cloud & Infrastructure
 
-LinkedIn Email Afficher l’image
-
-
-
-
-Afficher l’image Afficher l’image Afficher l’image
-
-👋 About me
-
-I'm a 5th-year engineering student at ESPRIT (Tunis), specializing in Cloud Computing & Infrastructure.
-I enjoy building the platforms applications run on: private clouds, Kubernetes clusters, automated pipelines and monitoring,
-and connecting them with applied AI (machine learning, LLMs, computer vision, embeddings).
-
-<table align="center"> <tr> <td align="center" width="25%">☁️<br/><b>Private Cloud</b><br/><sub>OpenStack · Kubernetes · Ansible</sub></td> <td align="center" width="25%">🔄<br/><b>CI/CD</b><br/><sub>GitLab CI/CD · SonarQube</sub></td> <td align="center" width="25%">📈<br/><b>Observability</b><br/><sub>Prometheus · Grafana</sub></td> <td align="center" width="25%">🤖<br/><b>Applied AI</b><br/><sub>ML · LLMs · Computer Vision</sub></td> </tr> </table>
-🛠️ Tech stack
-☁️ Cloud & Infrastructure
-
-Afficher l’image
 Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image
 
-🔄 CI/CD & Observability
+Containers, Automation & CI/CD
 
-Afficher l’image
-Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image
+Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image
 
-🤖 AI & Machine Learning
+Observability
 
-Afficher l’image
-Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image
+Afficher l’image Afficher l’image
 
-💻 Development
+Development
 
-Afficher l’image
 Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image
 
+AI & Machine Learning
+
+Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image
+
+Certifications
+
+Afficher l’image Afficher l’image
+
 🚀 Featured projects
-☁️ GRINTA · Private cloud + AI-powered sport & wellness platform
+Project	What it is	Stack	Repo
+GRINTA
+Private cloud + AI platform	Private OpenStack cloud with a PaaS layer. Kubernetes cluster deployed with reusable Ansible roles, monitored with Prometheus and Grafana, with alerting and load forecasting. The hosted app uses Random Forest for coach matching, Llama 4 Scout (via Groq) for meal photo analysis and MediaPipe Pose for posture analysis.	OpenStack · Kubernetes · Ansible · Prometheus · Grafana · Prophet · MediaPipe	🔗
+STRATUS	Student analytics platform with several ML services (dropout risk, path recommendation, segmentation, performance prediction), trained in Jupyter and served through REST APIs.	Python · XGBoost · Random Forest · FastAPI · Next.js	🔗
+ESPRITTECH platform	Academic project governance platform, containerized and deployed on Kubernetes, with a GitLab CI/CD pipeline and an embeddings model matching topics with applications.	Spring Boot · Angular · Docker · Kubernetes · GitLab CI/CD · SonarQube	🔗
+💼 Experience
+Role	Company	Period
+Cloud & AI Intern	ESPRITTECH, Tunis	Jun 2026 – Aug 2026
+Software Development Intern	SOTETEL, Tunis	Jul 2025 – Aug 2025
 
-Afficher l’image Afficher l’image Afficher l’image
-
-Design and deployment of a private cloud with a PaaS layer hosting a sport and wellness application.
-
-Infrastructure: OpenStack private cloud, Kubernetes cluster deployed with reusable Ansible roles, containerized workloads
-Kubernetes architecture: control plane (API Server, etcd, Scheduler, Controller Manager) and worker nodes (kubelet, kube-proxy, container runtime)
-Observability: real-time monitoring of nodes, pods and resources with Prometheus & Grafana, alerting scenarios, and load forecasting with Prophet
-AI features: coach matching with Random Forest, meal photo analysis (calories and macros) with Llama 4 Scout via Groq, real-time posture analysis and rep counting with MediaPipe Pose
-
-Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image
-
-🔗 View repository
-
-🎓 Academic projects governance platform · ESPRITTECH internship
-
-Afficher l’image Afficher l’image Afficher l’image
-
-Platform for managing academic topics, applications, projects, teams, deliverables and evaluation.
-
-Containerized services with Docker and deployed them on a Kubernetes cluster
-Built a GitLab CI/CD pipeline: automated build, code quality checks with SonarQube, and deployment
-Integrated an embeddings model to automatically match proposed topics with student applications
-
-Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image
-
-🔗 View repository
-
-📊 STRATUS · Student analytics platform with Machine Learning
-
-Afficher l’image Afficher l’image
-
-Several ML services: dropout risk prediction, learning path recommendation, student segmentation and academic performance prediction.
-
-Trained and evaluated models in Jupyter (Random Forest, XGBoost, KNN, K-Means)
-Exposed the models through REST APIs with FastAPI
-Web app built with Next.js, frontend on Vercel and backend services on Render
-
-Afficher l’image Afficher l’image Afficher l’image Afficher l’image
-
-🔗 View repository
-
-💼 Experience & certifications
-<table align="center"> <tr> <th>Role</th> <th>Company</th> <th>Period</th> </tr> <tr> <td>☁️ Cloud & AI Intern</td> <td><b>ESPRITTECH</b>, Tunis</td> <td>Jun 2026 – Aug 2026</td> </tr> <tr> <td>💻 Software Development Intern</td> <td><b>SOTETEL</b>, Tunis</td> <td>Jul 2025 – Aug 2025</td> </tr> </table>
-
-Afficher l’image Afficher l’image
-
-📈 GitHub activity
-
-Afficher l’image Afficher l’image
-
-Afficher l’image
-
-Afficher l’image
-
-📫 Let's connect
-
-I'm open to Cloud, DevOps and Cloud + AI opportunities, especially for a 6-month PFE starting January 2027.
-
-Email LinkedIn
-
-Afficher l’image
+🔎 Looking for a 6-month final-year internship (PFE) in Cloud / DevOps, starting January 2027.
