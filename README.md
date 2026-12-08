@@ -1,53 +1,69 @@
-<!-- ====================================================== README DE PROFIL GITHUB - PALETTE NEUTRE (beige, taupe, marron) 1) Remplacez YOUR_GITHUB_USERNAME par votre nom d'utilisateur GitHub 2) Remplacez les liens "#" par les liens de vos dépôts ====================================================== -->
-Hi there 👋 Afficher l’image
-🎓 Final-year Computer Engineering student at ESPRIT, majoring in Cloud Computing & Infrastructure
-☁️ I build infrastructure: OpenStack, Kubernetes, Ansible, Prometheus/Grafana
-🤖 I like applying AI to real applications: embeddings, LLMs, computer vision, load forecasting
-🔄 I automate delivery with Docker, GitLab CI/CD and SonarQube
-📫 Reach me: salimagoubi9@gmail.com
-💡 About me
+# Hi there 👋 ![Profile views](https://komarev.com/ghpvc/?username=nouha-hadjbrahim&label=Profile%20views&color=0e75b6&style=flat)
 
-I'm a final-year engineering student who enjoys the layer under the application: the cloud, the cluster and the pipeline that make a product run. In my GRINTA project, I designed a private OpenStack cloud with a PaaS layer, automated the Kubernetes cluster with Ansible roles, monitored it with Prometheus and Grafana, and hosted an AI-powered sport and wellness application on top of it. During my internship at ESPRITTECH, I containerized an academic project platform, deployed it on Kubernetes and built its GitLab CI/CD pipeline.
+- 🎓 Final-year *Computer Engineering* student at *ESPRIT*, majoring in *Cloud Computing*
+- ☁️ I build infrastructure: *OpenStack*, *Kubernetes*, *Ansible*, *Prometheus/Grafana*
+- 🤖 I like applying *ML to infrastructure* — predictive load forecasting, model deployment
+- 🌱 Currently learning *Terraform*, *ArgoCD*, *AWS*, *AZURE* and *cloud security*
+- 📫 Reach me: *nouhahbhbn@gmail.com*
 
-🌐 Socials
+## 💡 About me
 
-LinkedIn Gmail
+I started with software development — Java, Spring Boot, Angular — before discovering that what
+I really enjoy is the layer underneath. For my final-year project, my team and I built a private
+OpenStack cloud from scratch rather than renting one: compute, storage, identity and networking,
+then an Ansible-automated Kubernetes cluster on top, with Prometheus and Grafana to actually see
+what was happening. With no infrastructure team behind us, every failure was ours to diagnose —
+and that is what made me want to do this for a living.
 
-💻 Tech Stack
+## 🌐 Socials
 
-Cloud & Infrastructure
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nouha-hadjbrahim)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nouhahbhbn@gmail.com)
 
-Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image
+## 💻 Tech Stack
 
-Containers, Automation & CI/CD
+*Cloud & Infrastructure*
 
-Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image
+![OpenStack](https://img.shields.io/badge/OpenStack-ED1944?style=for-the-badge&logo=openstack&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
 
-Observability
+*Containers, Automation & CI/CD*
 
-Afficher l’image Afficher l’image
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
+![GitLab CI](https://img.shields.io/badge/GitLab%20CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)
 
-Development
+*Observability*
 
-Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 
-AI & Machine Learning
+*Development & Data*
 
-Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
-Certifications
+## 🚀 Featured projects
 
-Afficher l’image Afficher l’image
+| Project | What it is | Stack |
+|---|---|---|
+| *GRINTA — Private cloud* | OpenStack cloud built from scratch, Ansible-automated Kubernetes cluster, monitoring and predictive resource forecasting | OpenStack · Kubernetes · Ansible · Prometheus · Grafana |
+| *STRATUS* | Student analytics platform — six ML services served through an API | Python · scikit-learn · FastAPI · Next.js |
+| *EspritTECH platform* | Academic project governance platform, containerised and deployed to production with an embeddings model | Docker · Kubernetes · REST APIs |
 
-🚀 Featured projects
-Project	What it is	Stack	Repo
-GRINTA
-Private cloud + AI platform	Private OpenStack cloud with a PaaS layer. Kubernetes cluster deployed with reusable Ansible roles, monitored with Prometheus and Grafana, with alerting and load forecasting. The hosted app uses Random Forest for coach matching, Llama 4 Scout (via Groq) for meal photo analysis and MediaPipe Pose for posture analysis.	OpenStack · Kubernetes · Ansible · Prometheus · Grafana · Prophet · MediaPipe	🔗
-STRATUS	Student analytics platform with several ML services (dropout risk, path recommendation, segmentation, performance prediction), trained in Jupyter and served through REST APIs.	Python · XGBoost · Random Forest · FastAPI · Next.js	🔗
-ESPRITTECH platform	Academic project governance platform, containerized and deployed on Kubernetes, with a GitLab CI/CD pipeline and an embeddings model matching topics with applications.	Spring Boot · Angular · Docker · Kubernetes · GitLab CI/CD · SonarQube	🔗
-💼 Experience
-Role	Company	Period
-Cloud & AI Intern	ESPRITTECH, Tunis	Jun 2026 – Aug 2026
-Software Development Intern	SOTETEL, Tunis	Jul 2025 – Aug 2025
 
-🔎 Looking for a 6-month final-year internship (PFE) in Cloud / DevOps, starting January 2027.
+---
+
+🔎 *Looking for a 6-month final-year internship in Cloud / DevOps / SRE, starting January 2027.*
