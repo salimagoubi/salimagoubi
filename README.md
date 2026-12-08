@@ -1,54 +1,51 @@
-## Hi there 👋
-
-<!--
-**salimagoubi/salimagoubi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...<!-- ====================================================== README DE PROFIL GITHUB 1) Remplacez YOUR_GITHUB_USERNAME par votre vrai nom d'utilisateur GitHub (3 endroits) 2) Remplacez les liens "#" des projets par les liens de vos dépôts ====================================================== -->
+<!-- ====================================================== README DE PROFIL GITHUB - VERSION DESIGN 1) Remplacez YOUR_GITHUB_USERNAME par votre vrai nom d'utilisateur GitHub (partout) 2) Remplacez les liens "#" des projets par les liens de vos dépôts ====================================================== -->
 
 Afficher l’image
 
-LinkedIn Email
+Typing SVG
 
-👋 About me
 
-I'm a 5th-year engineering student at ESPRIT (Tunis), specializing in Cloud Computing & Infrastructure. I enjoy building the platforms that applications run on: private clouds, Kubernetes clusters, automated pipelines and monitoring, and I like connecting them with applied AI (machine learning, LLMs, computer vision, embeddings).
 
-☁️ Building and automating private cloud infrastructure with OpenStack, Kubernetes and Ansible
-🔄 Setting up CI/CD pipelines with GitLab CI/CD and SonarQube
-📈 Adding observability with Prometheus and Grafana
-🤖 Integrating AI services (ML models, LLMs, embeddings) into real applications
-🎯 Looking for a 6-month end-of-study internship (PFE) starting January 2027 in Cloud, DevOps or Cloud + AI
-🛠️ Tech stack
 
-Cloud & Infrastructure
+LinkedIn Email Afficher l’image
 
-Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image
 
-CI/CD & Observability
 
-Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image
-
-AI & Machine Learning
 
 Afficher l’image Afficher l’image Afficher l’image
 
-Random Forest · XGBoost · KNN · K-Means · Embeddings · LLMs · MediaPipe · Prophet (time series)
+👋 About me
 
-Development
+I'm a 5th-year engineering student at ESPRIT (Tunis), specializing in Cloud Computing & Infrastructure.
+I enjoy building the platforms applications run on: private clouds, Kubernetes clusters, automated pipelines and monitoring,
+and connecting them with applied AI (machine learning, LLMs, computer vision, embeddings).
 
-Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image
+<table align="center"> <tr> <td align="center" width="25%">☁️<br/><b>Private Cloud</b><br/><sub>OpenStack · Kubernetes · Ansible</sub></td> <td align="center" width="25%">🔄<br/><b>CI/CD</b><br/><sub>GitLab CI/CD · SonarQube</sub></td> <td align="center" width="25%">📈<br/><b>Observability</b><br/><sub>Prometheus · Grafana</sub></td> <td align="center" width="25%">🤖<br/><b>Applied AI</b><br/><sub>ML · LLMs · Computer Vision</sub></td> </tr> </table>
+🛠️ Tech stack
+☁️ Cloud & Infrastructure
+
+Afficher l’image
+Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image
+
+🔄 CI/CD & Observability
+
+Afficher l’image
+Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image
+
+🤖 AI & Machine Learning
+
+Afficher l’image
+Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image
+
+💻 Development
+
+Afficher l’image
+Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image
 
 🚀 Featured projects
-☁️ GRINTA: Private cloud + AI-powered sport & wellness platform
+☁️ GRINTA · Private cloud + AI-powered sport & wellness platform
+
+Afficher l’image Afficher l’image Afficher l’image
 
 Design and deployment of a private cloud with a PaaS layer hosting a sport and wellness application.
 
@@ -57,11 +54,13 @@ Kubernetes architecture: control plane (API Server, etcd, Scheduler, Controller 
 Observability: real-time monitoring of nodes, pods and resources with Prometheus & Grafana, alerting scenarios, and load forecasting with Prophet
 AI features: coach matching with Random Forest, meal photo analysis (calories and macros) with Llama 4 Scout via Groq, real-time posture analysis and rep counting with MediaPipe Pose
 
-OpenStack Kubernetes Docker Ansible Prometheus Grafana Prophet Random Forest MediaPipe
+Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image
 
-[🔗 Repository](https://github.com/Mustapha-who/Grinta-angular)
+🔗 View repository
 
-🎓 Academic project governance platform (internship at ESPRITTECH)
+🎓 Academic projects governance platform · ESPRITTECH internship
+
+Afficher l’image Afficher l’image Afficher l’image
 
 Platform for managing academic topics, applications, projects, teams, deliverables and evaluation.
 
@@ -69,11 +68,13 @@ Containerized services with Docker and deployed them on a Kubernetes cluster
 Built a GitLab CI/CD pipeline: automated build, code quality checks with SonarQube, and deployment
 Integrated an embeddings model to automatically match proposed topics with student applications
 
-Spring Boot Angular Docker Kubernetes GitLab CI/CD SonarQube Embeddings
+Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image Afficher l’image
 
-🔗 Repository
+🔗 View repository
 
-📊 STRATUS: Student analytics platform with Machine Learning
+📊 STRATUS · Student analytics platform with Machine Learning
+
+Afficher l’image Afficher l’image
 
 Several ML services: dropout risk prediction, learning path recommendation, student segmentation and academic performance prediction.
 
@@ -81,25 +82,27 @@ Trained and evaluated models in Jupyter (Random Forest, XGBoost, KNN, K-Means)
 Exposed the models through REST APIs with FastAPI
 Web app built with Next.js, frontend on Vercel and backend services on Render
 
-Python FastAPI Next.js Random Forest XGBoost K-Means
+Afficher l’image Afficher l’image Afficher l’image Afficher l’image
 
-[🔗 Repository](https://github.com/adem-fennani/stratus-ml)
+🔗 View repository
 
-💼 Experience
-Role	Company	Period
-Cloud & AI Intern	ESPRITTECH, Tunis	Jun 2026 – Aug 2026
-Software Development Intern	SOTETEL, Tunis	Jul 2025 – Aug 2025
-🏅 Certifications
-Hedera: HCF and HCDA
-📈 GitHub stats
+💼 Experience & certifications
+<table align="center"> <tr> <th>Role</th> <th>Company</th> <th>Period</th> </tr> <tr> <td>☁️ Cloud & AI Intern</td> <td><b>ESPRITTECH</b>, Tunis</td> <td>Jun 2026 – Aug 2026</td> </tr> <tr> <td>💻 Software Development Intern</td> <td><b>SOTETEL</b>, Tunis</td> <td>Jul 2025 – Aug 2025</td> </tr> </table>
 
 Afficher l’image Afficher l’image
 
-📫 Let's connect
+📈 GitHub activity
 
-I'm open to discussing Cloud, DevOps and Cloud + AI opportunities, especially for a PFE starting January 2027.
-
-📧 salimagoubi9@gmail.com · 💼 LinkedIn
+Afficher l’image Afficher l’image
 
 Afficher l’image
--->
+
+Afficher l’image
+
+📫 Let's connect
+
+I'm open to Cloud, DevOps and Cloud + AI opportunities, especially for a 6-month PFE starting January 2027.
+
+Email LinkedIn
+
+Afficher l’image
